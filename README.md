@@ -35,9 +35,6 @@ NEXT_PUBLIC_WLD_APP_ID=app_staging_xxx
 
 # 你的 Action 名稱
 NEXT_PUBLIC_WLD_ACTION=verify-human
-
-# API Key（用於後端驗證）
-WLD_API_KEY=ak_xxx
 ```
 
 ### 3. 取得 World ID 憑證
@@ -46,7 +43,6 @@ WLD_API_KEY=ak_xxx
 2. 建立新應用程式或選擇現有應用程式
 3. 複製 App ID（格式：`app_xxx` 或 `app_staging_xxx`）
 4. 在「Actions」中建立一個 action，名稱對應 `NEXT_PUBLIC_WLD_ACTION`
-5. 取得 API Key（格式：`ak_xxx`）
 
 ### 4. 啟動開發伺服器
 
